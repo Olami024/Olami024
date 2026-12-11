@@ -1,42 +1,41 @@
 # Hi, I'm Aderayo! 👋
 
-**Applied Philosopher | Ethics Adviser | Aspiring Data Engineer | Responsible Data Systems | Founder, ETHENTRA**
+**Applied Philosopher | Ethics Adviser | Building in Data Engineering & Responsible Data Systems | Founder, ETHENTRA**
 
-I am an applied philosopher, ethics adviser, PhD candidate, and aspiring data engineer with interdisciplinary interests spanning philosophy, ethics, data, and technology.
+I am an applied philosopher, ethics adviser, and PhD candidate with growing interests and technical pursuits in data engineering and responsible technology.
 
-My work and intellectual interests explore the relationship between **data, intelligence, knowledge, and human decision-making**, particularly how emerging technologies shape business, institutions, and society.
+My interests lie at the intersection of **data, intelligence, knowledge, and human decision-making**, particularly how they influence technology, business, institutions, and society.
 
-I am currently developing my technical expertise in Python, SQL, and data engineering while exploring how data infrastructure, analytics, and responsible technology can support reliable systems and better decision-making.
+I am currently developing my technical skills in Python, SQL, and data engineering, with a focus on understanding how reliable data infrastructure and well-designed data systems support better decisions.
 
-Through my work, I seek to connect philosophical inquiry and ethical reasoning with practical technological development.
+I use GitHub to document my learning journey, develop practical projects, experiment with data technologies, and explore the relationship between data, philosophy, ethics, and technology.
 
-### 🚀 Current Technical Focus
+### 🚀 Current Learning Focus
 - Python
 - SQL
 - Data Engineering
 - Data Management
 - Data Architecture
-- Data Analytics
 
-### 🔭 Areas of Interest
-- AI and Machine Learning
+### 🔭 Long-term Interests
 - AI Engineering
+- Artificial Intelligence and Machine Learning
 - Data Architecture and Infrastructure
 - Philosophy of Data
 - Data Ethics and AI Ethics
 - Responsible Data Systems
 - Technology Governance
 
-### 💡 What I'm Building
-I use GitHub to document my technical learning journey, develop practical projects, experiment with data technologies, and explore solutions at the intersection of data, ethics, and technology.
+### 💡 What I'm Working Towards
+Building practical data engineering projects, strengthening my technical foundations, and developing solutions that connect reliable data systems with responsible technological practices.
 
 As Founder of **ETHENTRA (Ethics at the Centre)**, I am also interested in advancing research, ethical advisory, and responsible technological development.
 
 ### 🤝 Let's Connect
-I am interested in research collaborations, technology projects, interdisciplinary conversations, and opportunities to explore the ethical and practical dimensions of data and emerging technologies.
+I welcome research collaborations, technology projects, interdisciplinary conversations, and opportunities to explore the ethical and practical dimensions of data and emerging technologies.
 
-- **Website:** [aderayoadelanwa.com](https://aderayoadelanwa.com)
-- **GitHub:** [@Olami024](https://github.com/Olami024)
-- **ORCID:** [0009-0002-3800-2661](https://orcid.org/0009-0002-3800-2661)
+- **Website:** https://aderayoadelanwa.com
+- **GitHub:** https://github.com/Olami024
+- **ORCID:** https://orcid.org/0009-0002-3800-2661
 
-*Exploring ideas. Building systems. Keeping ethics at the centre.*
+*Exploring ideas. Developing technical capabilities. Keeping ethics at the centre.*
