@@ -1,8 +1,8 @@
 # Hi, I'm Aderayo! 👋
 
-**Applied Philosopher | Ethics Adviser | Building in Data Engineering & Responsible Data Systems | Founder, ETHENTRA**
+**Applied Philosopher | Building in Data Engineering & Responsible Data Systems | Founder, ETHENTRA**
 
-I am an applied philosopher, ethics adviser, and PhD candidate with growing interests and technical pursuits in data engineering and responsible technology.
+I am an applied philosopher, ethicist, and PhD candidate with growing interests and technical pursuits in data engineering and responsible technology.
 
 My interests lie at the intersection of **data, intelligence, knowledge, and human decision-making**, particularly how they influence technology, business, institutions, and society.
 
